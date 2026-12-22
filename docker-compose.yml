@@ -22,7 +22,7 @@ services:
     restart: unless-stopped
     environment:
       PORT: "3000"
-      ORIGIN: https://${POKERDEX_DOMAIN:-pokerdex.rastrovin.org}
+      ORIGIN: https://${POKERDEX_DOMAIN:-pokerdex.viniaraujo.dev}
       # The server-rendered public pages (/g/<slug>, /explorar) fetch the API from inside the
       # network: for them "/api" is not same-origin, since this container serves only the app.
       # The browser keeps using /api through the edge proxy.
